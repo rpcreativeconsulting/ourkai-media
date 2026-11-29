@@ -55,3 +55,7 @@ Picture rebuilt with cards_v2.py and build_v8.sh: new hook (Chinese medicine), n
 
 Ryan: the Wood opening (treetop wind) reads as static; wind is retired as a Reel sound. New Wood bed: snd/R03_scene_A_wood_v2_birds.mp3, Runway 6df3f765-1e09-454b-aff0-bd85e3447b82 (sound effects, 6.48 s): songbirds only, 88% of energy at 3-8 kHz, none below 1 kHz (no wind, no hum), -25.4 dB mean. A first take (830105f8) came back near silent (-69 dB) and was not used.
 Assembly (the approved light assembly, Option 1): the birds at one flat level (-2 dB), 0-6.45 s, a 0.15 s cross-fade into the existing master soundscape from 6.3 s (fire onward unchanged). No filters. Picture untouched (stream copy). Finals: media/reels/G2/R03_phases_ig.mp4 and _fb.mp4.
+
+## v9 picture (Nov 29, Ryan: make it one idea, the season)
+
+cards_v3.py + build_v9.sh. Element lines now name the season only (Wood spring, Fire summer, Earth the turn of every season, Metal autumn, Water winter); question card "Which season were you born in?" with no CTA (the end card carries the one ask). End card cut from the Nov 27 master from 26.2 s (that master had a ghosted double lockup at 25.7-26.1 s, now gone). Source clips re-downloaded from Runway (Assets rows 49-52, 165, 76). Sound: the v9 birds master above. 31.04 s.
