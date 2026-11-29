@@ -50,3 +50,8 @@ Assembled: snd/R03_snd_assembled_v1.wav from wood v1, fire v2, earth v1, metal v
 ## v8 (Nov 25): rebuild with new copy
 
 Picture rebuilt with cards_v2.py and build_v8.sh: new hook (Chinese medicine), new element body lines, question card "Which one sounds like you?" on water-worn basalt (Runway f705b073), Wood clip replaced by a locked-off redwood clip (Runway 81cfd71a, normal speed; the old tilt 23ef3643 was choppy and is rejected), end card with the lockup only (Ryan: no "Coming soon" line; endcard.py with the ask left empty). Sound: the approved Nov 22 natural soundscape, taken from the previous master, trimmed to 30.0 s with a 0.6 s end fade (edge fade only).
+
+## v9 (Nov 29, Ryan): birds replace the wind opening
+
+Ryan: the Wood opening (treetop wind) reads as static; wind is retired as a Reel sound. New Wood bed: snd/R03_scene_A_wood_v2_birds.mp3, Runway 6df3f765-1e09-454b-aff0-bd85e3447b82 (sound effects, 6.48 s): songbirds only, 88% of energy at 3-8 kHz, none below 1 kHz (no wind, no hum), -25.4 dB mean. A first take (830105f8) came back near silent (-69 dB) and was not used.
+Assembly (the approved light assembly, Option 1): the birds at one flat level (-2 dB), 0-6.45 s, a 0.15 s cross-fade into the existing master soundscape from 6.3 s (fire onward unchanged). No filters. Picture untouched (stream copy). Finals: media/reels/G2/R03_phases_ig.mp4 and _fb.mp4.
