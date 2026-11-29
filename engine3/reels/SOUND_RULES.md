@@ -37,6 +37,8 @@ SOUND RULES (Ryan, Nov 22; replaces the Nov 18 mixing rules and the clean_audio.
 - Every quality the sound needs (how loud, how soft, how it starts and ends, what it contains) is written into the prompt and fixed at generation.
 - If a bed is wrong in any way (hum, too loud, a sudden sound, the wrong mood, the wrong length), it is regenerated with a better prompt. It is never repaired.
 
+1b. No wind (Ryan, Nov 29). Wind and treetop-wind beds read as static on phone speakers. Never prompt for wind, and add "no wind" to every nature prompt. For forest or Wood scenes use birds.
+
 2. New sound for every piece of content. No reuse.
 - Every Reel, Story and video gets its own new sound, generated for it. No bed is used twice: not in another Reel, not in a Story, not in a re-cut or ad version of a different piece.
 - A re-cut of the same Reel (v2, v3) may keep its own beds only if the picture timing is unchanged; if the timing changes, generate new beds at the new lengths.
