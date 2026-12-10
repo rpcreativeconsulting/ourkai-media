@@ -17,6 +17,7 @@ Revisions
 - Nov 23: center 23 changed to a thumbprint in dark clay (an image that stands for "you"); post 22 rewritten from
   "Which realm do you ignore?" to "Three kinds of qi move your day." (people feel the three qi without knowing them).
 - Nov 25: Day Master names set by Ryan Nov 24 applied to post 27 and post 26 cover and slides (The Great Tree, The Soil, The Axe); post 27 cta "Save this" (mid tier).
+- Dec 9 (Ryan): post 26 cover and slides name the stems (Jiǎ … Guǐ), not the pictures; 22's comment line and the slide-5 'link in bio' lines removed.
 - Dec 9 (Ryan): no more "Save this" or send-to-a-friend asks on tiles or in captions; post 27's SAVE THIS line removed.
 - Dec 9 (Ryan): post 27 sub rewritten to name the stems, not the pictures ("The Great Tree, the Rain" read as what a Day Master is; the image is one way in). "Coming soon to the app" dropped.
 - Nov 25: post 25 accent changed from "and what you leave behind." to "your later years and your children." (classical hour-pillar map; the money and investing lines had no source).
@@ -60,7 +61,7 @@ TILES = [  # profile order, approved
     dict(post=26, slug='meet-your-day-master', template='plate', bg='slate', dark=True, kicker='BaZi', palace='8 · NE · 26',
          art='ten_stems', head='Meet your Day Master.', body='The stem of your birth day is', accent='your center.', cta='Swipe for all ten →'),
     dict(post=22, slug='three-qi', template='question', bg='paper', dark=False, kicker='Find yourself', palace='1 · N · 22',
-         head='Three kinds of qi move your day.', sub='Time, place and you. Most of us feel them without knowing their names.', cta='Comment the one you feel most'),
+         head='Three kinds of qi move your day.', sub='Time, place and you. Most of us feel them without knowing their names.'),
     dict(post=27, slug='which-day-master', template='question', bg='slate', dark=True, kicker='Find yourself', palace='6 · NW · 27',
          head='Ten Day Masters. Which are you?', sub='From Jiǎ to Guǐ. Ten stems, ten natures.'),
 ]
@@ -77,8 +78,7 @@ SLIDES = [  # post 21, slides 2-5, on the shared paper; wording follows the app'
     dict(post=21, n=4, char='人', label='Self · who we are', head='Self: who you are.',
          body='Your actions and reactions. Your patterns, emotions, skills and choices. BaZi reads the nature you were born with. In the app: You.'),
     dict(post=21, n=5, char='circles', label='Sāncái · three realms of qi', head='Where all three meet.',
-         body="That's where you live, every moment: cosmic timing, physical space and your own nature. Most of us only ever look at one.",
-         cta='See how it reads · link in bio'),
+         body="That's where you live, every moment: cosmic timing, physical space and your own nature. Most of us only ever look at one."),
 ]
 
 
@@ -93,8 +93,7 @@ SLIDES26 = [  # post 26, slides 2-5, on the shared slate
          body='Your chart holds eight characters. The stem of your birth day sits at the center, and the rest is read from it.'),
     dict(n=3, art='Yang', head='Five are Yang.', body='One for each element.'),
     dict(n=4, art='Yin', head='Five are Yin.', body='One for each element.'),
-    dict(n=5, art='all', head='Which one are you?', body='Your Day Master is one layer. Your full chart is the rest.',
-         cta='See how it reads · link in bio'),
+    dict(n=5, art='all', head='Which one are you?', body='Your Day Master is one layer. Your full chart is the rest.'),
 ]
 
 
@@ -109,8 +108,8 @@ def _art_three_realms(c):
 
 
 def _art_ten_stems(c):
-    stems = [('甲', 'Great Tree'), ('乙', 'Vine'), ('丙', 'Sun'), ('丁', 'Candle'), ('戊', 'Mountain'),
-             ('己', 'Soil'), ('庚', 'Axe'), ('辛', 'Jewel'), ('壬', 'Ocean'), ('癸', 'Rain')]
+    stems = [('甲', 'Jiǎ'), ('乙', 'Yǐ'), ('丙', 'Bǐng'), ('丁', 'Dīng'), ('戊', 'Wù'),
+             ('己', 'Jǐ'), ('庚', 'Gēng'), ('辛', 'Xīn'), ('壬', 'Rén'), ('癸', 'Guǐ')]  # Dec 9 (Ryan): stems, not pictures
     cells = ''.join(
         f'<div style="display:flex;flex-direction:column;align-items:center;gap:5px">'
         f'<div class="ok-zh" style="font-size:24px;color:{c["accent"]}">{z}</div>'
@@ -188,15 +187,15 @@ def build_slides(bgdir=None):
             rows = ''.join(
                 f'<div style="display:flex;align-items:center;gap:16px;padding:7px 0;border-top:0.5px solid {d["rule"]}">'
                 f'<div class="ok-zh" style="font-size:30px;width:40px;text-align:center;color:{EL[e]}">{z}</div>'
-                f'<div><div class="ok-label" style="color:{d["head"]}">{name}</div>'
-                f'<div class="ok-label" style="font-size:8px;color:{d["soft"]};margin-top:3px">{py} · {pol} {e}</div></div></div>'
+                f'<div><div class="ok-label" style="color:{d["head"]}">{py}</div>'
+                f'<div class="ok-label" style="font-size:8px;color:{d["soft"]};margin-top:3px">{pol} {e}</div></div></div>'
                 for z, py, name, pol, e in STEMS if pol == s['art'])
             art = f'<div style="position:absolute;left:29px;right:29px;top:84px">{rows}</div>'
         else:
             cells = ''.join(
                 f'<div style="display:flex;flex-direction:column;align-items:center;gap:5px">'
                 f'<div class="ok-zh" style="font-size:24px;color:{EL[e]}">{z}</div>'
-                f'<div class="ok-label" style="font-size:6.4px;letter-spacing:.12em;color:{d["soft"]}">{name[4:]}</div></div>'
+                f'<div class="ok-label" style="font-size:6.4px;letter-spacing:.12em;color:{d["soft"]}">{py}</div></div>'
                 for z, py, name, pol, e in STEMS)
             art = f'<div style="position:absolute;left:29px;right:29px;top:96px;display:grid;grid-template-columns:repeat(5,1fr);row-gap:18px">{cells}</div>'
         cta = f'<div class="ok-label" style="color:{d["label"]};margin-top:16px">{s["cta"]}</div>' if s.get('cta') else ''
