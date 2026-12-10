@@ -17,6 +17,7 @@ Revisions
 - Nov 23: center 23 changed to a thumbprint in dark clay (an image that stands for "you"); post 22 rewritten from
   "Which realm do you ignore?" to "Three kinds of qi move your day." (people feel the three qi without knowing them).
 - Nov 25: Day Master names set by Ryan Nov 24 applied to post 27 and post 26 cover and slides (The Great Tree, The Soil, The Axe); post 27 cta "Save this" (mid tier).
+- Dec 9 (Ryan): no more "Save this" or send-to-a-friend asks on tiles or in captions; post 27's SAVE THIS line removed.
 - Dec 9 (Ryan): post 27 sub rewritten to name the stems, not the pictures ("The Great Tree, the Rain" read as what a Day Master is; the image is one way in). "Coming soon to the app" dropped.
 - Nov 25: post 25 accent changed from "and what you leave behind." to "your later years and your children." (classical hour-pillar map; the money and investing lines had no source).
 - Nov 23: post 25 rewritten from "Not your sun sign. Your own chart." to "Do you know your birth hour?" (Bǐng is The Sun in our own
@@ -61,7 +62,7 @@ TILES = [  # profile order, approved
     dict(post=22, slug='three-qi', template='question', bg='paper', dark=False, kicker='Find yourself', palace='1 · N · 22',
          head='Three kinds of qi move your day.', sub='Time, place and you. Most of us feel them without knowing their names.', cta='Comment the one you feel most'),
     dict(post=27, slug='which-day-master', template='question', bg='slate', dark=True, kicker='Find yourself', palace='6 · NW · 27',
-         head='Ten Day Masters. Which are you?', sub='From Jiǎ to Guǐ. Ten stems, ten natures.', cta='Save this'),
+         head='Ten Day Masters. Which are you?', sub='From Jiǎ to Guǐ. Ten stems, ten natures.'),
 ]
 
 OPTIONS = {}  # approved Nov 20; earlier options in the matrix Assets sheet
