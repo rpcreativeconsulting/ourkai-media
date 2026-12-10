@@ -18,6 +18,7 @@ Revisions
   "Which realm do you ignore?" to "Three kinds of qi move your day." (people feel the three qi without knowing them).
 - Nov 25: Day Master names set by Ryan Nov 24 applied to post 27 and post 26 cover and slides (The Great Tree, The Soil, The Axe); post 27 cta "Save this" (mid tier).
 - Dec 9 (Ryan): post 26 cover and slides name the stems (Jiǎ … Guǐ), not the pictures; 22's comment line and the slide-5 'link in bio' lines removed.
+- Dec 10 (Ryan): post 26 slides 2-5 rebuilt: the stems as ten moments in nature, one year of a growing thing (Book of Han, Hanshu 21). Cover unchanged.
 - Dec 9 (Ryan): no more "Save this" or send-to-a-friend asks on tiles or in captions; post 27's SAVE THIS line removed.
 - Dec 9 (Ryan): post 27 sub rewritten to name the stems, not the pictures ("The Great Tree, the Rain" read as what a Day Master is; the image is one way in). "Coming soon to the app" dropped.
 - Nov 25: post 25 accent changed from "and what you leave behind." to "your later years and your children." (classical hour-pillar map; the money and investing lines had no source).
@@ -88,13 +89,20 @@ STEMS = [('甲', 'Jiǎ', 'The Great Tree', 'Yang', 'Wood'), ('丙', 'Bǐng', 'Th
          ('乙', 'Yǐ', 'The Vine', 'Yin', 'Wood'), ('丁', 'Dīng', 'The Candle', 'Yin', 'Fire'), ('己', 'Jǐ', 'The Soil', 'Yin', 'Earth'),
          ('辛', 'Xīn', 'The Jewel', 'Yin', 'Metal'), ('癸', 'Guǐ', 'The Rain', 'Yin', 'Water')]
 
-SLIDES26 = [  # post 26, slides 2-5, on the shared slate
-    dict(n=2, art='day', head='The stem of your birth day.',
-         body='Your chart holds eight characters. The stem of your birth day sits at the center, and the rest is read from it.'),
-    dict(n=3, art='Yang', head='Five are Yang.', body='One for each element.'),
-    dict(n=4, art='Yin', head='Five are Yin.', body='One for each element.'),
-    dict(n=5, art='all', head='Which one are you?', body='Your Day Master is one layer. Your full chart is the rest.'),
+SLIDES26 = [  # post 26, slides 2-5, on the shared slate. Dec 10 (Ryan): the stems are concepts seen in nature, not things.
+    # Source: Book of Han, Treatise on Pitch and Calendar (Hanshu 21): 出甲於甲，奮軋於乙，明炳於丙，大盛於丁，豐楙於戊，理紀於己，斂更於庚，悉新於辛，懷任於壬，陳揆於癸。
+    dict(n=2, art='cycle', head='Not ten things. Ten moments.',
+         body='The Book of Han reads them as one year of a growing thing, seed to seed.'),
+    dict(n=3, art='out', head='Growth pushes out.', body='Stems one to five: from the seed to full leaf.'),
+    dict(n=4, art='in', head='Growth draws in.', body='Stems six to ten: from harvest back to seed.'),
+    dict(n=5, art='all', head='Which moment are you?', body='Your Day Master is one layer. Your full chart is the rest.'),
 ]
+NATURE = {  # plain-English paraphrase of Hanshu 21, one line per stem
+    '甲': 'breaks out of its shell', '乙': 'bends, and pushes through', '丙': 'out in the open, bright',
+    '丁': 'at full strength', '戊': 'lush and abundant', '己': 'takes its shape',
+    '庚': 'gathers in, and changes', '辛': 'everything made new', '壬': 'carries new life within',
+    '癸': 'measured, ready to begin again'}
+SEQ = '甲乙丙丁戊己庚辛壬癸'
 
 
 def _art_three_realms(c):
@@ -180,17 +188,27 @@ def build_slides(bgdir=None):
         out.append((f'G3-{s["post"]}_{slug[s["post"]]}_slide-{s["n"]}', h))
     d = T.DARK
     for s in SLIDES26:
-        if s['art'] == 'day':
-            art = (f'<div class="ok-zh" style="position:absolute;left:0;right:0;top:60px;text-align:center;font-size:150px;color:{d["accent"]}">日</div>'
-                   f'<div class="ok-label" style="position:absolute;left:0;right:0;top:238px;text-align:center;color:{d["label"]}">Rì Zhǔ · the Day Master</div>')
-        elif s['art'] in ('Yang', 'Yin'):
+        byz = {z: (py, pol, e) for z, py, name, pol, e in STEMS}
+        if s['art'] == 'cycle':
+            import math
+            pts = ''
+            for i, z in enumerate(SEQ):
+                a = math.radians(i * 36 - 90); x, y = 92 * math.cos(a), 92 * math.sin(a)
+                pts += (f'<text x="{x:.1f}" y="{y + 8:.1f}" text-anchor="middle" font-family="oK Noto SC, Noto Serif SC" font-size="22" fill="{EL[byz[z][2]]}">{z}</text>')
+                a2, a3 = math.radians(i * 36 - 90 + 11), math.radians(i * 36 - 90 + 25)
+                pts += (f'<path d="M{92*math.cos(a2):.1f},{92*math.sin(a2):.1f} A92,92 0 0,1 {92*math.cos(a3):.1f},{92*math.sin(a3):.1f}" fill="none" stroke="{d["rule"]}" stroke-width="0.8" opacity="0.7"/>')
+            seed = f'<circle r="3" fill="{d["accent"]}"/>'
+            art = (f'<svg style="position:absolute;left:0;right:0;margin:auto;top:50px" width="200" height="200" viewBox="-115 -115 230 230">{pts}{seed}</svg>'
+                   f'<div class="ok-label" style="position:absolute;left:0;right:0;top:254px;text-align:center;color:{d["label"]}">Shí gān · one year, seed to seed</div>')
+        elif s['art'] in ('out', 'in'):
+            seq = SEQ[:5] if s['art'] == 'out' else SEQ[5:]
             rows = ''.join(
-                f'<div style="display:flex;align-items:center;gap:16px;padding:7px 0;border-top:0.5px solid {d["rule"]}">'
-                f'<div class="ok-zh" style="font-size:30px;width:40px;text-align:center;color:{EL[e]}">{z}</div>'
-                f'<div><div class="ok-label" style="color:{d["head"]}">{py}</div>'
-                f'<div class="ok-label" style="font-size:8px;color:{d["soft"]};margin-top:3px">{pol} {e}</div></div></div>'
-                for z, py, name, pol, e in STEMS if pol == s['art'])
-            art = f'<div style="position:absolute;left:29px;right:29px;top:84px">{rows}</div>'
+                f'<div style="display:flex;align-items:center;gap:14px;padding:6px 0;border-top:0.5px solid {d["rule"]}">'
+                f'<div class="ok-zh" style="font-size:28px;width:38px;text-align:center;color:{EL[byz[z][2]]}">{z}</div>'
+                f'<div><div class="ok-label" style="color:{d["head"]}">{byz[z][0]} <span style="color:{d["soft"]};font-size:7.5px">· {byz[z][1]} {byz[z][2]}</span></div>'
+                f'<div class="ok-accent" style="font-size:13px;color:{d["accent"]};margin-top:2px">{NATURE[z]}</div></div></div>'
+                for z in seq)
+            art = f'<div style="position:absolute;left:29px;right:29px;top:80px">{rows}</div>'
         else:
             cells = ''.join(
                 f'<div style="display:flex;flex-direction:column;align-items:center;gap:5px">'
