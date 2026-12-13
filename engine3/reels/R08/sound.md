@@ -6,9 +6,11 @@ Rules: engine3/reels/SOUND_RULES.md: music by default, made for this Reel, never
 
 Picture: picture/R08_picture_silent.mp4, built by R08/build.sh from R08/cards.py. Wide to close:
 - 0 to 4 s, a sundial's shadow on bare stone at first light. "Do you know what time you were born?"
-- 4 to 8 s, four clay vessels on a stone ledge, the light moving across them. "It's a quarter of your chart. Year, month, day, and the hour."
-- 8 to 12 s, steam rising from two stoneware cups. "Ask someone who was there. Then see what the hour adds."
+- 4 to 8 s, four clay vessels on a stone ledge, the light moving across them. "The hour is the inner part of your life. How you think. How you see the world."
+- 8 to 12 s, steam rising from two stoneware cups. "How you invest. You and your children. All read from the hour you were born."
 - 12 to 16 s, end card: the lockup on near-black with ourkai.io under it (no ask).
+
+Copy rewritten Dec 13 (Ryan): say what the hour pillar reads in a life (inner life, how you think and see the world, how you invest, your children), not that it is a quarter of the chart. Source: Ryan's teaching of the hour pillar; picture and music unchanged.
 
 Image prompts use the six-part formula (lessons 75 to 77). All three motion clips passed on the first try.
 
