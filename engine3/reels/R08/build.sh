@@ -2,7 +2,7 @@
 # src/: v1_sundial.mp4, v2_vessels.mp4, v3_sapling.mp4, v4_cups.mp4 (1080p upscales).
 # Cuts at 4, 8, 12 and 16 s (60 BPM, one 4/4 bar per scene); end card 16 to 20 s.
 set -e
-S=src; C=cards; T=20; M=${1:-../../../engine3/reels/R08/snd/R08_music_v2.mp3}
+S=src; C=cards; T=20; M=${1:-../../../engine3/reels/R08/snd/R08_music_v4.mp3}
 SC="setsar=1,fps=24,format=yuv420p"; UP="scale=1080:1920:flags=lanczos"
 ffmpeg -v error -y -i $S/v1_sundial.mp4 -i $S/v2_vessels.mp4 -i $S/v3_sapling.mp4 -i $S/v4_cups.mp4 -loop 1 -framerate 24 -t 4.45 -i $C/end.png \
  -loop 1 -framerate 24 -t $T -i $C/o1.png -loop 1 -framerate 24 -t $T -i $C/o2.png -loop 1 -framerate 24 -t $T -i $C/o3.png -loop 1 -framerate 24 -t $T -i $C/o4.png \

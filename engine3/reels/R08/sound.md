@@ -48,3 +48,12 @@ Why: the three-beat rewrite crowded investing and children into one beat, the cu
 | File | Runway task | Checks |
 |---|---|---|
 | snd/R08_music_v2.mp3 | e2ae4dda-d1c2-4876-b9a1-c6d31a73225f | Lo-fi soul, 60 BPM asked, one bar per beat: felt piano alone, bass enters, brushed snare and shaker, jazz guitar melody, then one final piano chord. Instruments only. 20.04 s. -19.0 LUFS (about 1 dB under the -18 to -13 range; R05 shipped at -19.8). It builds as asked: about -18.8 dB at 0 s, -17.0 at 4 s, -16.9 at 8 s, -13.0 at 12 s (fullest), then -19.7 at 16 s, -38.5 at 18 s, -67.7 at 19.5 s. Used as delivered. Measured only; not listened to by the session. Replaces v1 (v1 had a flat level and no build). |
+
+## Music v4 (Dec 13): faster, per Ryan ("is the music too slow?")
+
+v2 measured 60 BPM with about one note a second for the first 8 s: the hook beat was the emptiest part. Ryan asked if it was too slow and left the call to Claude: yes. New brief: 90 BPM, groove from the first second, no slow intro; 4 s per beat is exactly six beats at 90 BPM, so the cuts stay in time.
+
+| File | Runway task | Checks |
+|---|---|---|
+| snd/R08_music_v3.mp3 (not used) | 96a30cc4-5d4c-4cf9-9734-ea2bc4aa3a8e | 89 BPM, dense from 0 s, -16.3 LUFS, but delivered 29.0 s and still playing at full level at 20 s (about -16 dB); fades out 24 to 28 s. Cutting at 20 s would chop the music, so regenerated (try 1 of 2 on this bed). |
+| snd/R08_music_v4.mp3 | a2eda24f-1da4-4c8d-a672-b77804642a04 | Lo-fi soul, 89 BPM measured: felt piano motif, bass, brushed kick and snare, shaker, jazz guitar answer. Instruments only. 20.04 s. -16.4 LUFS. About 5.5 note onsets a second from 0 s (v2 had 1.0). Full groove 0 to 16 s, then the final chord: -20 dB at 16 s, -38 dB at 18 s, -75 dB at 19.5 s. Used as delivered. Measured only; not listened to by the session. |
