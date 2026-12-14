@@ -11,8 +11,9 @@ os.makedirs(OUT, exist_ok=True)
 svg = open(os.path.join(ENG, 'lockup.svg')).read().split('?>', 1)[1].replace('<svg ', "<svg style='width:700px;height:auto;display:block' ")
 CARDS = {
  'o1': SCRIM + card(True, bottom=470, kicker='BaZi &middot; The hour pillar', head='Do you know what time<br>you were born?', hm=True),
- 'o2': SCRIM + card(True, bottom=470, head='The hour is the inner<br>part of your life.', hm=True, body='How you think.', accent='How you see the world.'),
- 'o3': SCRIM + card(True, bottom=300, head='How you invest.<br>You and your children.', hm=True, body='All read from', accent='the hour you were born.'),
+ 'o2': SCRIM + card(True, bottom=470, head='Your birth hour holds<br>your inner life.', hm=True, body='How you think.', accent='How you see the world.'),
+ 'o3': SCRIM + card(True, bottom=470, head='What you plant<br>for later.', hm=True, body='How you invest.', accent='Your bond with your children.'),
+ 'o4': SCRIM + card(True, bottom=300, head="Don't know your hour?", hm=True, body='Ask someone', accent='who was there.'),
 }
 END = (f'<div style="position:absolute;inset:0;background:#0e0d0b"></div><div style="position:absolute;left:190px;top:560px;width:700px">{svg}</div>'
        "<div style=\"position:absolute;left:0;right:0;top:1330px;text-align:center;font-family:'oK Mono';font-weight:500;font-size:30px;letter-spacing:.26em;text-transform:uppercase;color:#d4af6e\">ourkai.io</div>")
