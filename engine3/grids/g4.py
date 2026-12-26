@@ -1,18 +1,18 @@
-"""Grid 4 (posts 28-36), hybrid draft: photos top and bottom rows, slate plates at 34 and 35, teal center. Post 31 uses bg 'room' (Runway 60d3898a, continuous room) since Dec 26: the doorway retake e175e0eb's half-wall read as a pasted panel behind the title. Gold word or two in each title (Ryan, Dec 20). Backgrounds: bg/<name>.png from the Runway task ids in the matrix (teal is drawn: (45,97,95) top, (127,160,151) middle, (170,130,98) bottom)."""
-import os as _os, math
+"""Grid 4 (posts 28-36), hybrid draft: photos top and bottom rows, slate plates at 34 and 35, teal center. Post 31 uses bg 'room' (Runway 60d3898a, continuous room) since Dec 26: the doorway retake e175e0eb's half-wall read as a pasted panel behind the title. Gold word or two in each title (Ryan, Dec 20). Backgrounds: bg/<name>.png from the Runway task ids in the matrix (teal is drawn: (45,97,95) top, (127,160,151) middle, (170,130,98) bottom). Dec 26 cinematic pass (pending Ryan): new Runway stills for 28 curtain3 (4f98b0f9), 29 window2 (59df28b3), 30 sand2 (c8b4e758), 31 room3 (d53612ee), 36 stones2 (f51babf7); 28, 29 and 31 now take cream type (dark=True) because the new photos are mid-dark; 33 keeps its photo but inks its top labels (top_ink) so they read on the pale sky. """
+import os as _os, math, re
 _HERE=_os.path.dirname(_os.path.abspath(__file__))
 def G(t, dark):
     return f'<span style="font-weight:500;color:{"#d4af6e" if dark else "#8a5e24"}">{t}</span>'
 TILES=[
- dict(post=28,template='horizon',bg='curtain',dark=False,kicker='Feng Shui',palace='4 · SE · 28',head='Some homes just '+G('feel easy.',False),body='Wind and water,',accent='room by room.'),
- dict(post=33,template='horizon',bg='boat',dark=True,kicker='The almanac',palace='9 · S · 33',head='Not every day is '+G('for everything.',True),body='The almanac marks days to begin, and days to wait.'),
- dict(post=29,template='sky',bg='window',dark=False,kicker='Feng Shui',palace='2 · SW · 29',head='Same room. A '+G('different year.',False),body='The corner that worked last year may not work this one.'),
+ dict(post=28,template='horizon',bg='curtain3',dark=True,kicker='Feng Shui',palace='4 · SE · 28',head='Some homes just '+G('feel easy.',True),body='Wind and water,',accent='room by room.'),
+ dict(post=33,template='horizon',bg='boat',dark=True,top_ink='#1f2419',kicker='The almanac',palace='9 · S · 33',head='Not every day is '+G('for everything.',True),body='The almanac marks days to begin, and days to wait.'),
+ dict(post=29,template='sky',bg='window2',dark=True,kicker='Feng Shui',palace='2 · SW · 29',head='Same room. A '+G('different year.',True),body='The corner that worked last year may not work this one.'),
  dict(post=34,template='plate',bg='slate',dark=True,kicker='Today',palace='3 · E · 34',art='pillars',head='Your good day '+G('isn’t mine.',True),body='The same day meets every chart differently.'),
  dict(post=32,template='character',bg='teal',dark=True,kicker='冬至 · Winter Solstice',palace='5 · Center · 32',char='冬至',head='The longest night. Then the light turns.',body='Dec 21, 12:50 PM Pacific. Dec 22 in Asia.'),
  dict(post=35,template='plate',bg='slate',dark=True,kicker='The almanac',palace='7 · W · 35',art='yiji',head='You check the weather. Why not '+G('the day?',True),body='The almanac has sorted days for centuries. oürkai reads them for you.'),
- dict(post=30,template='horizon',bg='sand',dark=False,kicker='Feng Shui',palace='8 · NE · 30',head='Some seats just '+G('think better.',False),body='Eight directions. Each has a use.'),
- dict(post=36,template='sky',bg='stones',dark=True,kicker='Calendar',palace='1 · N · 36',head='Pick the day before you '+G('book it.',True),body='Some days suit a start. Some don’t.'),
- dict(post=31,template='horizon',bg='room',dark=False,kicker='Find yourself',palace='6 · NW · 31',head='Ever walk into a room and '+G('feel off?',False),body='Feng Shui reads a room by direction and by time.'),
+ dict(post=30,template='horizon',bg='sand2',dark=False,kicker='Feng Shui',palace='8 · NE · 30',head='Some seats just '+G('think better.',False),body='Eight directions. Each has a use.'),
+ dict(post=36,template='sky',bg='stones2',dark=True,kicker='Calendar',palace='1 · N · 36',head='Pick the day before you '+G('book it.',True),body='Some days suit a start. Some don’t.'),
+ dict(post=31,template='horizon',bg='room3',dark=True,kicker='Find yourself',palace='6 · NW · 31',head='Ever walk into a room and '+G('feel off?',True),body='Feng Shui reads a room by direction and by time.'),
 ]
 def art_yiji(c):
     col=lambda z,lab,sub,x,clr: (f'<div style="position:absolute;left:{x}px;top:92px;width:120px;text-align:center">'
@@ -47,5 +47,8 @@ def build(bgdir):
         elif k=='plate': h=TP.plate(src,t['dark'],t['kicker'],t['palace'],t['head'],t.get('body'),t.get('accent'),art=globals()['art_'+t['art']](c))
         elif k=='character': h=TP.character(src,t['dark'],t['kicker'],t['palace'],t['char'],t['head'],t.get('body'),t.get('accent'))
         elif k=='question': h=TP.question(src,t['dark'],t['kicker'],t['palace'],t['head'],t.get('sub'))
+        if t.get('top_ink'):  # labels over a pale sky on a dark tile: ink the two top labels, keep the gold rule
+            i=h.index('<div class="ok-top">'); j=h.index('</div>',i)
+            h=h[:i]+re.sub(r'color:#[0-9a-fA-F]{6}','color:'+t['top_ink'],h[i:j])+h[j:]
         out.append((t['post'],h))
     return out
