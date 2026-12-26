@@ -1,4 +1,4 @@
-"""Grid 4 (posts 28-36), hybrid draft: photos top and bottom rows, slate plates at 34 and 35, teal center. Gold word or two in each title (Ryan, Dec 20). Backgrounds: bg/<name>.png from the Runway task ids in the matrix (teal is drawn: (45,97,95) top, (127,160,151) middle, (170,130,98) bottom)."""
+"""Grid 4 (posts 28-36), hybrid draft: photos top and bottom rows, slate plates at 34 and 35, teal center. Post 31 uses bg 'room' (Runway 60d3898a, continuous room) since Dec 26: the doorway retake e175e0eb's half-wall read as a pasted panel behind the title. Gold word or two in each title (Ryan, Dec 20). Backgrounds: bg/<name>.png from the Runway task ids in the matrix (teal is drawn: (45,97,95) top, (127,160,151) middle, (170,130,98) bottom)."""
 import os as _os, math
 _HERE=_os.path.dirname(_os.path.abspath(__file__))
 def G(t, dark):
@@ -12,7 +12,7 @@ TILES=[
  dict(post=35,template='plate',bg='slate',dark=True,kicker='The almanac',palace='7 · W · 35',art='yiji',head='You check the weather. Why not '+G('the day?',True),body='The almanac has sorted days for centuries. oürkai reads them for you.'),
  dict(post=30,template='horizon',bg='sand',dark=False,kicker='Feng Shui',palace='8 · NE · 30',head='Some seats just '+G('think better.',False),body='Eight directions. Each has a use.'),
  dict(post=36,template='sky',bg='stones',dark=True,kicker='Calendar',palace='1 · N · 36',head='Pick the day before you '+G('book it.',True),body='Some days suit a start. Some don’t.'),
- dict(post=31,template='horizon',bg='doorway',dark=False,kicker='Find yourself',palace='6 · NW · 31',head='Ever walk into a room and '+G('feel off?',False),body='Feng Shui reads a room by direction and by time.'),
+ dict(post=31,template='horizon',bg='room',dark=False,kicker='Find yourself',palace='6 · NW · 31',head='Ever walk into a room and '+G('feel off?',False),body='Feng Shui reads a room by direction and by time.'),
 ]
 def art_yiji(c):
     col=lambda z,lab,sub,x,clr: (f'<div style="position:absolute;left:{x}px;top:92px;width:120px;text-align:center">'
