@@ -22,6 +22,6 @@ c['t1']=veil+blk(H(f"That's <span style='color:{G}'>everyone's</span> week.",130
    f'<div class="b" style="color:#e6dec8;font-size:50px;margin-top:44px">Yours depends on your element,<br>your hour, your year.</div>',700)
 c['t2']=veil+blk(H(f'oürkai shows you how<br>to make the most<br>of <span style="color:{G}">your</span> day.',112)+
    f'<div class="b" style="color:#e6dec8;font-size:50px;margin-top:36px">Every day.</div>'
-   f'<div class="cta" style="color:{G};font-size:30px;letter-spacing:.2em;margin-top:64px">Comment OURKAI to get notified</div>',640)
+   f'<div class="cta" style="color:{G};font-size:30px;letter-spacing:.2em;margin-top:64px">Comment OURKAI</div>',640)
 c['logo']=f'<div style="position:absolute;inset:0;background:#0e0d0b"></div><img src="{LOCK}" style="position:absolute;left:50%;top:50%;width:560px;transform:translate(-50%,-50%)">'
 render(c,'/home/claude/scratch/v6/f')
