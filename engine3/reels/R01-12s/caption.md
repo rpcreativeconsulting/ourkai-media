@@ -2,11 +2,11 @@
 
 ## Instagram
 Everything is connected. Including you.
-\u3164
+ㅤ
 In Chinese metaphysics, the five elements make one another in a circle. Wood feeds Fire. Fire creates Earth. Earth produces Metal. Metal produces Water. Water nourishes Wood. Then it begins again. It's called the Production cycle.
-\u3164
+ㅤ
 Your chart holds its own mix of the five. Which one feels most like you?
-\u3164
+ㅤ
 #ourkai #fiveelements #chinesemetaphysics #selfdiscovery #slowliving
 
 ## Facebook

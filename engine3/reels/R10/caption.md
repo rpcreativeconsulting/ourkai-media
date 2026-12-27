@@ -2,11 +2,11 @@
 
 ## Instagram
 You get two fresh starts this winter.
-\u3164
+ㅤ
 The first is January 1, when the calendar turns. The second is February 3, at Start of Spring (Lìchūn, 立春), when a BaZi year begins. That's 5:46 PM Pacific, and already February 4 in Asia.
-\u3164
+ㅤ
 So start small now, and begin for real in February. What will you begin twice?
-\u3164
+ㅤ
 #ourkai #bazi #newyear #freshstart #slowliving
 
 ## Facebook
