@@ -1,4 +1,4 @@
-"""oürkai type lock (canon v3). One source for fonts and type settings.
+"""ourkai type lock (canon v3). One source for fonts and type settings.
 
 Every post, board and render takes its fonts from here. Values come from
 ourkai-brand-kit.md §3 (sizes on a 1080 px post), scaled to the 360 px board

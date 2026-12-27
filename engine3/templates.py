@@ -1,11 +1,11 @@
-"""oürkai post templates (canon v3). Each template has one job in the funnel and needs one kind of background.
+"""ourkai post templates (canon v3). Each template has one job in the funnel and needs one kind of background.
 
 T1 Horizon   · hook                 · photo, calm lower 40%      · headline and body anchored to the bottom
 T2 Sky       · second hook          · photo, calm upper 50%      · headline and body hang from the top
 T3 Plate     · depth (save)         · shared paper or slate      · a drawn diagram in the middle, text at the bottom
 T4 Character · solar terms, stems   · shared paper or slate      · one large Chinese character, text at the bottom
 T5 Question  · find yourself        · shared paper or slate      · a large question, readable as a thumbnail
-T6 Brand     · oürkai centers       · the bowl hero              · official lockup only
+T6 Brand     · ourkai centers       · the bowl hero              · official lockup only
 """
 import os as _os
 _HERE = _os.path.dirname(_os.path.abspath(__file__))

@@ -9,7 +9,7 @@ TILES=[
  dict(post=29,template='sky',bg='window2',dark=True,kicker='Feng Shui',palace='2 · SW · 29',head='Same room. A '+G('different year.',True),body='The corner that worked last year may not work this one.'),
  dict(post=34,template='plate',bg='slate',dark=True,kicker='Today',palace='3 · E · 34',art='pillars',head='Your good day '+G('isn’t mine.',True),body='The same day meets every chart differently.'),
  dict(post=32,template='character',bg='teal',dark=True,kicker='冬至 · Winter Solstice',palace='5 · Center · 32',char='冬至',head='The longest night. Then the light turns.',body='Dec 21, 12:50 PM Pacific. Dec 22 in Asia.'),
- dict(post=35,template='plate',bg='slate',dark=True,kicker='The almanac',palace='7 · W · 35',art='yiji',head='You check the weather. Why not '+G('the day?',True),body='The almanac has sorted days for centuries. oürkai reads them for you.'),
+ dict(post=35,template='plate',bg='slate',dark=True,kicker='The almanac',palace='7 · W · 35',art='yiji',head='You check the weather. Why not '+G('the day?',True),body='The almanac has sorted days for centuries. ourkai reads them for you.'),
  dict(post=30,template='horizon',bg='sand',dark=False,top_ink='#1f2419',kicker='Feng Shui',palace='8 · NE · 30',head='Some seats just '+G('think better.',False),body='Eight directions. Each has a use.'),
  dict(post=36,template='sky',bg='stones2',dark=True,kicker='Calendar',palace='1 · N · 36',head='Pick the day before you '+G('book it.',True),body='Some days suit a start. Some don’t.'),
  dict(post=31,template='horizon',bg='room3',dark=True,kicker='Find yourself',palace='6 · NW · 31',head='Ever walk into a room and '+G('feel off?',True),body='Feng Shui reads a room by direction and by time.'),

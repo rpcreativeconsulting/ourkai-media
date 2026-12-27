@@ -1,4 +1,4 @@
-oürkai Reels: defaults, sound and Runway rules
+ourkai Reels: defaults, sound and Runway rules
 
 REEL DEFAULTS (approved by Ryan, Nov 18, 2026, Reel 1 "Same sky")
 - Format: 9:16, 1080 × 1920, for Instagram and Facebook, unless Ryan asks for another size. Text stays out of the top 280 px and bottom 420 px and 96 px from the sides. (A 4:5 cut-down only for a paid feed ad.)
@@ -127,7 +127,7 @@ CHECK BEFORE A REEL GOES OUT
 6. Does every picture show the line written over it?
 7. Does any line or caption name a weekday? If so, change it to "day".
 
-oürkai working rules for Runway: save credits, no duplicates
+ourkai working rules for Runway: save credits, no duplicates
 
 BEFORE ANYTHING IS GENERATED
 1. Show the plan first: what, how long, the estimated credits. Wait for approval for anything beyond small sound effects and still grounds.

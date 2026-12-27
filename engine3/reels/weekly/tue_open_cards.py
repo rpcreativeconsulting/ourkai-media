@@ -17,6 +17,6 @@ c['c3c']=B('Open days are made<br>for beginnings.',1010,56)
 for i,w in enumerate(['Launch it.','Sign up.','Book it.']):
     c[f'c4{i}']=sh+H(w,200,1100)
 c['c5']=shc+H(f'Same day.<br><span style="color:{G}">Different for you.</span>',130,780)+B('Your element. Your hour. Your year.',1110,46)
-c['c6']=shc+H(f'oürkai reads<br>it for <span style="color:{G}">you.</span>',140,760)+K('COMMENT OURKAI',1130,G,34)
+c['c6']=shc+H(f'ourkai reads<br>it for <span style="color:{G}">you.</span>',140,760)+K('COMMENT OURKAI',1130,G,34)
 c['c7']=f'<div style="position:absolute;inset:0;background:#0e0d0b"></div><img src="{LOCK}" style="position:absolute;left:50%;top:47%;width:340px;transform:translate(-50%,-50%)">'
 render(c,'/home/claude/scratch/r1/f')
