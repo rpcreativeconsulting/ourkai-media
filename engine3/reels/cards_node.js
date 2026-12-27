@@ -1,6 +1,6 @@
-// Type cards for the 12 s Five Elements re-cut (R01-12s) and "Two fresh starts" (R10).
+// Type cards and cover titles for the 12 s Five Elements re-cut (R01-12s) and "Two fresh starts" (R10).
 // Node version of cardlib.py for containers without Python Playwright. Same fonts, same font check.
-// Run: node demo_cards.js <outdir>
+// Run: node cards_node.js <outdir>
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
 const out = path.resolve(process.argv[2]); fs.mkdirSync(out, { recursive: true });
 const F = 'file://' + path.resolve(__dirname, '../../fonts') + '/';
@@ -31,6 +31,9 @@ const cards = {
   t3: beat('The second is on', 'February 3.', 'Start of Spring. When a BaZi year begins.'),
   t4_ground: `<div style="position:absolute;inset:0;background:linear-gradient(#295b5a,#386a69,#4c7e7b,#799d93,#9fad9c,#c6b59b,#e2b893)"></div>${grain}`,
   t4: `<div class="b" style="top:400px;text-align:center"><div class="h" style="font-size:124px">What will you<br><b style="color:#f0c79a">begin twice?</b></div><div class="s" style="color:#f5efe0;font-size:46px">Small now. For real in February.</div></div>`,
+  // Covers: title inside the centre 1080 x 1350, clear of the grid crop. Laid over a frame of each Reel.
+  f_cover: `<div class="b" style="top:290px;text-align:center"><div class="h" style="font-size:112px;line-height:1.02">Everything is<br>connected.<br><b>Including you.</b></div></div>`,
+  t_cover: `<div class="b" style="top:1230px;text-align:center"><div class="h" style="font-size:132px;line-height:1.03">Two<br><b>fresh starts.</b></div></div>`,
   t_end: ground + mid(560, 700) + `<div class="k" style="position:absolute;left:0;right:0;top:1330px">ourkai.io</div>`,
 };
 (async () => {

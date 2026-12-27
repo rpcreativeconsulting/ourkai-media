@@ -1,5 +1,5 @@
-# R10 "Two fresh starts" (idea ST-06): demo, Dec 26, 2026. Not approved, not scheduled.
-Clips already in Runway: clouds 807db614, door 8320ca38, sunrise 062bae68 (sunrise was set aside for the launch Reel RL01; replace it there).
+# R10 "Two fresh starts" (idea ST-06): final cut Dec 27, 2026. Waiting for Ryan's OK, not scheduled.
+Clips: clouds 807db614, door 8320ca38, sunrise 062bae68, upscaled 1.52x (e100c098, 148168b7, 02f7cdcc). The sunrise was set aside for the launch Reel RL01; replace it there.
 Source: the BaZi year turns at Start of Spring (San Ming Tong Hui; depth reference). Feb 3, 2027, 5:46 PM PT; Feb 4 in Asia, so the caption says so.
-Sound is a placeholder: the unused bed 96a30cc4, faded at 16 s.
-Before posting: Ryan's yes to naming Feb 3 ahead of the date, 1080p upscales of the three clips, a new 16 s bed, the cover.
+Ryan allowed naming Feb 3 ahead of the date in this Reel (Dec 27, chose "Both").
+21 s, the length of the bed (the demo was 16 s). File: media/reels/G4/R10_two-fresh-starts.mp4.
