@@ -1,26 +1,30 @@
 # R14 Major Cold · proposed Jan 20, 2027, 12:00 PM PT
 
 ## Instagram
-The cold peaks here. Spring is two weeks out.
+You're done with winter. Winter isn't done.
 ㅤ
-Major Cold (Dàhán, 大寒) began last night at 11:30 PM Pacific, already January 20 in Asia. It's the last of the 24 solar terms, so the BaZi year ends at its coldest.
+The holidays are packed away, the coat still lives by the door, and January feels like it's been going for months.
 ㅤ
-What comes next is Start of Spring, on February 3 at 5:46 PM Pacific (February 4 in Asia). That's when a new BaZi year begins.
+Today, find one thing that's already growing. A bud on a branch. A green tip in the dirt. A sunset a little later than last week's.
 ㅤ
-What can wait two more weeks?
+Major Cold (Dàhán, 大寒) began last night at 11:30 PM Pacific, already January 20 in Asia. It's the last of the 24 solar terms. Start of Spring comes next, on February 3 at 5:46 PM Pacific (February 4 in Asia).
 ㅤ
-#ourkai #solarterms #bazi #seasonalliving #slowliving
+The coldest name on the calendar is also the last one before spring.
+ㅤ
+#ourkai #solarterms #winter #seasonalliving #slowliving
 
 ## Facebook
-The cold peaks here. Spring is two weeks out.
+You're done with winter. Winter isn't done.
 
-Major Cold (Dàhán, 大寒) began last night at 11:30 PM Pacific, already January 20 in Asia. It's the last of the 24 solar terms, so the BaZi year ends at its coldest.
+The holidays are packed away, the coat still lives by the door, and January feels like it's been going for months.
 
-What comes next is Start of Spring, on February 3 at 5:46 PM Pacific (February 4 in Asia). That's when a new BaZi year begins.
+Today, find one thing that's already growing. A bud on a branch. A green tip in the dirt. A sunset a little later than last week's.
 
-What can wait two more weeks?
+Major Cold (Dàhán, 大寒) began last night at 11:30 PM Pacific, already January 20 in Asia. It's the last of the 24 solar terms. Start of Spring comes next, on February 3 at 5:46 PM Pacific (February 4 in Asia).
+
+The coldest name on the calendar is also the last one before spring.
 
 #ourkai
 
 ## Alt text
-A lone tree on a dark hill at dusk, light breaking through clouds over a dark sea, and a small green sprout in dark soil. Text: The cold peaks here. Spring is two weeks out. February 3 is Start of Spring.
+A lone tree on a dark hill at dusk, a small green sprout in dark soil, and light breaking through clouds over a dark sea. Text: You're done with winter. Winter isn't done. Find one thing already growing. Major Cold comes last. Start of Spring is next.

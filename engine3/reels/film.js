@@ -39,9 +39,11 @@ const kit = {
   // One place for every line on a picture: headline of two lines, gold second line, one body line.
   beat: (a, b, s, from, to) =>
     `<div class="b" data-in="${from}" data-out="${to}" data-fade="0.45"><div class="h">${a}<br><b>${b}</b></div>${s ? `<div class="s">${s}</div>` : ''}</div>`,
-  endCard: from => `<div class="fill" style="background:#0e0d0b"></div>
+  // `line` is the invitation (content.md, the ladder): only where the Reel leads straight into that part of the app.
+  endCard: (from, line = '') => `<div class="fill" style="background:#0e0d0b"></div>
     <div data-in="${from + 0.3}" data-fade="0.7"><div style="position:absolute;left:190px;top:560px">${lockup(700)}</div>
-    <div class="k" style="position:absolute;left:0;right:0;top:1330px">ourkai.io</div></div>`,
+    <div class="k" style="position:absolute;left:0;right:0;top:${line ? 1410 : 1330}px">ourkai.io</div>
+    ${line ? `<div class="s" style="position:absolute;left:0;right:0;top:1212px;margin:0;text-align:center">${line}</div>` : ''}</div>`,
   coverTitle: (a, b, top = 1216, size = 116) =>
     `<div class="q" style="top:${top}px"><div class="h" style="font-size:${size}px;line-height:1.04">${a}<br><b>${b}</b></div></div>`,
   grain: `<svg class="fill" style="opacity:.10;mix-blend-mode:overlay"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix type="saturate" values="0"/></filter><rect width="1080" height="1920" filter="url(#n)"/></svg>`,

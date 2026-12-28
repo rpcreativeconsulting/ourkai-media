@@ -3,15 +3,15 @@ module.exports = ({ img, beat, endCard, coverTitle }) => ({
   length: 12,
   scenes: [
     { from: 0, to: 3.1, html: img('house.png', 'filter:brightness(.72) saturate(.85)') + '<canvas id="snow" class="fill" width="1080" height="1920"></canvas>'
-      + beat('The coldest stretch', 'starts today.', 'Minor Cold, one of 24 solar terms.', 0, 2.95) },
+      + beat('Everyone’s starting fresh.', 'You want to stay in.', 'You’ve had this January before.', 0, 3.0) },
     { from: 3.0, to: 6.1, html: img('lamp/0001.jpg').replace('<img ', '<img id="lamp" ')
-      + beat('The classics call winter', 'a time to store.', 'Its three months are for closing and storing.', 3.3, 5.95) },
+      + beat('Write one plan down.', 'Then close the book.', 'Tonight. It can wait for spring.', 3.25, 5.95) },
     { from: 6.0, to: 8.9, html: img('horizon.png')
-      + beat('If January feels slow,', 'that’s the season.', 'Not you.', 6.3, 8.8) },
+      + beat('The classics call winter', 'a time to store.', 'Minor Cold began today. It’s not just you.', 6.25, 8.8) },
     { from: 8.7, to: 12, html: endCard(8.7) },
   ],
   cover: img('house.png', 'filter:brightness(.72) saturate(.85)') + '<canvas id="snow" class="fill" width="1080" height="1920"></canvas>'
-    + coverTitle('The coldest stretch', 'starts today.', 1190, 112),
+    + coverTitle('You want', 'to stay in.', 1180, 132),
   tick: async t => {
     const lamp = document.getElementById('lamp');
     if (lamp && t >= 3 && t < 6.7) {

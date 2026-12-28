@@ -1,26 +1,30 @@
 # R13 Born in January? · proposed Jan 14, 2027, 12:00 PM PT
 
 ## Instagram
-Born in January? Look one year back.
+You read your animal. It didn't sound like you.
 ㅤ
-A BaZi year doesn't begin on January 1. It begins at Start of Spring (Lìchūn, 立春), when the sun reaches 315°. So every January birthday belongs to the year before, and so do the first days of February. It may not be the animal you've been reading.
+You looked up your birth year, read the description, and thought: that's someone else. If you were born in January, it may have been the wrong year.
 ㅤ
-It's one moment, so it can fall on two dates. The next one is February 3 at 5:46 PM in California. In Beijing it's already February 4.
+Try the one before. Born in January 1990? Read 1989. Then see which one sounds like you.
 ㅤ
-Which year have you been reading?
+A BaZi year doesn't begin on January 1. It turns at Start of Spring (Lìchūn, 立春), when the sun reaches 315°, around February 4. Every January birthday comes before that turn, so it belongs to the year before.
+ㅤ
+The year is one of your four pillars. In ourkai, you discover what your own chart says about you.
 ㅤ
 #ourkai #bazi #chinesezodiac #january #knowyourself
 
 ## Facebook
-Born in January? Look one year back.
+You read your animal. It didn't sound like you.
 
-A BaZi year doesn't begin on January 1. It begins at Start of Spring (Lìchūn, 立春), when the sun reaches 315°. So every January birthday belongs to the year before, and so do the first days of February. It may not be the animal you've been reading.
+You looked up your birth year, read the description, and thought: that's someone else. If you were born in January, it may have been the wrong year.
 
-It's one moment, so it can fall on two dates. The next one is February 3 at 5:46 PM in California. In Beijing it's already February 4.
+Try the one before. Born in January 1990? Read 1989. Then see which one sounds like you.
 
-Which year have you been reading?
+A BaZi year doesn't begin on January 1. It turns at Start of Spring (Lìchūn, 立春), when the sun reaches 315°, around February 4. Every January birthday comes before that turn, so it belongs to the year before.
+
+The year is one of your four pillars. In ourkai, you discover what your own chart says about you.
 
 #ourkai
 
 ## Alt text
-A ring of twelve months on a night-blue ground. A small sun moves from January 1 to early February. Text: Born in January? Look one year back. The BaZi year turns at Start of Spring. February 3, 5:46 PM in California is February 4, 9:46 AM in Beijing.
+A ring of twelve months on a night-blue ground, with a small sun moving from January 1 to early February. Text: You read your animal. It didn't sound like you. Born January 1990, 1989 is the year to read. The BaZi year turns at Start of Spring. Which one sounds like you?
