@@ -7,7 +7,7 @@ You put the light on. You sit down, then get up again. Nothing is wrong, and you
 ㅤ
 Tonight, stand in the doorway and look in like a guest would. Move the first thing you see. Leave the rest for another day.
 ㅤ
-Feng Shui teaches two layers. Form is what you can see: the layout, the furniture, the pile on the chair. Formula is what you can't: the directions, who lives there, and how the years change it. Form comes first, so that's where to start.
+Feng Shui teaches two layers. Form is what you can see: the layout, the light, the chair with its back to the view. Formula is what you can't: the directions, who lives there, and how the years change it. Form comes first, so that's where to start.
 ㅤ
 In ourkai, you explore the Feng Shui of your own home.
 ㅤ
