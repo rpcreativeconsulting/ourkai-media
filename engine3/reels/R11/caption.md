@@ -1,4 +1,4 @@
-# R11 Minor Cold · Jan 5, 2027, 12:00 PM PT · Ryan's copy (sent Dec 29, 7:01 PM PT). Storyboard waiting on Ryan
+# R11 Minor Cold · Jan 5, 2027, 12:00 PM PT · Ryan's copy (sent Dec 29, 7:01 PM PT). Final cut waiting on Ryan
 
 ## Instagram
 Everyone's starting fresh. You want to stay in.
