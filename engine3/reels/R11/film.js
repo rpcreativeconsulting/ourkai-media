@@ -1,4 +1,4 @@
-// R11 "Minor Cold", v7 STORYBOARD (Dec 29): one paper lamp, one locked camera. It burns low, a hand turns it off, the morning sun lights the paper. No video before Ryan's yes.
+// R11 "Minor Cold", v7 STORYBOARD (Dec 29, SET ASIDE: Ryan chose the "starting fresh" copy, these words and pictures do not fit it): one paper lamp, one locked camera. It burns low, a hand turns it off, the morning sun lights the paper. No video before Ryan's yes.
 // Stills: lamp_low 76b5f788, lamp_hand 8a9d4a6d, lamp_sun e44762eb. The lamp lines up in all three, so the cuts can dissolve in place.
 // Each still is raised 230 px so the hand clears the words, and its last strip of wood is stretched down to fill the frame (_up.png):
 // crop 1530x2300 from y 326, then rows 2626 to 2720 scaled to 420 px, stacked.
