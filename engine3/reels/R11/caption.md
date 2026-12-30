@@ -1,4 +1,4 @@
-# R11 Minor Cold · Jan 5, 2027, 12:00 PM PT · Ryan's copy (sent Dec 29, 7:01 PM PT). Pictures not agreed yet
+# R11 Minor Cold · Jan 5, 2027, 12:00 PM PT · Ryan's copy (sent Dec 29, 7:01 PM PT). Storyboard waiting on Ryan
 
 ## Instagram
 Everyone's starting fresh. You want to stay in.
@@ -17,6 +17,6 @@ If January feels slow, that's the season. It's not just you.
 Same text, plain blank lines, ending #ourkai.
 
 ## Alt text
-To write once the pictures are agreed.
+An old Japanese house on a snowy night. New white running shoes stand at the open door, facing the snow, while someone in thick socks walks back inside. By a paper lamp, a hand writes one line in a notebook. The hand then lays the closed notebook in an old wooden drawer. Text: Everyone's starting fresh. You want to stay in. Write one plan down. Then close the book. The classics call winter a time to store.
 
 Source: Huangdi Neijing, Su Wen 2 (winter's three months are called closing and storing).
