@@ -7,3 +7,5 @@ Ryan allowed naming Feb 3 ahead of the date in this Reel (Dec 27, chose "Both").
 ## v6, two gates (Jan 1, 2027)
 Opening still only. gates.png: Runway 4f24aa95-1a1e-43e0-abeb-a636b3996fb0 (d4fb1fb1-510c-4433-9ad4-0211ac586399 moved up, path continued below). Copy in frames/gates.jpg. Film file film_v6.js.
 Clip 1, first gate: 98ad1a5d-f966-48fa-852a-7be2bc072f11 (seedance-2.6, 5 s), start frame gates, end frame court.png (b67d7b24-0383-42ee-b450-84acbc94f659), frames in m_g1/. round.py <frames dir> fits an ellipse to both gates; far gate 0.98 to 0.99 throughout, near gate 0.97 or better until it leaves the frame.
+Clip 2, second gate: e2da93cc-dd9c-406e-a5c2-d47bfb5f41e4 (same settings), start frame is clip 1's last frame, end frame spring.png (953d0dd1-7e8d-43a5-b067-7dcd24972842, edited from f7784629-4d2c-4888-af07-8f63cf46d687), frames in m_g2/. Copy in frames/spring.jpg.
+Music: 77488ce6-8c55-4963-9a00-9dacb6c7e38d (eleven-music-v2.5, 14 s, instrumental, -15.0 LUFS, peak -0.6 dB), snd/R10_v6.mp3, used as delivered.

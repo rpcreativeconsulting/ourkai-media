@@ -1,11 +1,15 @@
-# R10 Two fresh starts · proposed Jan 1, 2027, 12:00 PM PT
+# R10 Two gates · Jan 1, 2027, 12:00 PM PT
 
 ## Instagram
-You get two fresh starts this winter.
+Not feeling the new year yet?
 ㅤ
-The first is January 1, when the calendar turns. The second is February 3, at Start of Spring (Lìchūn, 立春), when a BaZi year begins. That's 5:46 PM Pacific, and already February 4 in Asia.
+Everyone's posting goals, and you're still tired from last year.
 ㅤ
-So start small now, and begin for real in February. What will you begin twice?
+In BaZi, the new year hasn't started. It begins at Start of Spring (Lìchūn, 立春), on February 3 at 5:46 PM Pacific. That's already February 4 in Asia.
+ㅤ
+So you're not behind. Use January to rest, finish what's still open, and work out what you want.
+ㅤ
+ourkai shows you how each day meets your own chart, so you don't have to guess when to begin.
 ㅤ
 #ourkai #bazi #newyear #freshstart #slowliving
 
@@ -13,4 +17,6 @@ So start small now, and begin for real in February. What will you begin twice?
 Same text with plain blank lines, ending #ourkai only.
 
 ## Alt text
-Dawn clouds, a door opening onto warm light and a sunrise over misty hills, with the dates January 1 and February 3.
+A walk through two round stone gates, from a snowy winter courtyard into a sunlit garden where a plum tree is in pink blossom.
+
+Words and caption approved by Ryan Dec 31, 2026 ("this is better").
