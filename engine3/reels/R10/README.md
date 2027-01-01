@@ -3,3 +3,6 @@ Clips: clouds 807db614, door 8320ca38, sunrise 062bae68, upscaled 1.52x (e100c09
 Source: the BaZi year turns at Start of Spring (San Ming Tong Hui; depth reference). Feb 3, 2027, 5:46 PM PT; Feb 4 in Asia, so the caption says so.
 Ryan allowed naming Feb 3 ahead of the date in this Reel (Dec 27, chose "Both").
 21 s, the length of the bed (the demo was 16 s). File: media/reels/G4/R10_two-fresh-starts.mp4.
+
+## v6, two gates (Jan 1, 2027)
+Opening still only. gates.png: Runway 4f24aa95-1a1e-43e0-abeb-a636b3996fb0 (d4fb1fb1-510c-4433-9ad4-0211ac586399 moved up, path continued below). Copy in frames/gates.jpg. Film file film_v6.js. Not animated.
